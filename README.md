@@ -28,7 +28,7 @@ Simply provide a list of required channel IDs, and the decorator will automatica
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/telethon-join-required.git
+git clone https://github.com/YashaNajafi/telethon-join-required.git
 ```
 
 Or simply copy the module into your project.
