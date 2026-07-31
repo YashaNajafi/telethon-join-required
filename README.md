@@ -3,7 +3,6 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge)
 ![Telethon](https://img.shields.io/badge/Telethon-Latest-2CA5E0?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
-![Async](https://img.shields.io/badge/Async-Await-orange?style=for-the-badge)
 
 A lightweight, reusable decorator for **Telethon** that enforces mandatory Telegram channel membership before allowing a handler to execute.
 
